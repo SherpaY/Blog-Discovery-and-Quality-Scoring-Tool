@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:33:08Z",
+ "generated_at": "2026-12-15T01:37:37Z",
  "columns": [
   "scan_date",
   "title",
@@ -63,6 +63,54 @@
   "readability"
  ],
  "scans": [
+  {
+   "file": "scans/scan_202612150134_63.json",
+   "scan_id": 63,
+   "started_at": "2026-12-15T01:34:23Z",
+   "finished_at": "2026-12-15T01:37:37Z",
+   "status": "completed",
+   "trigger": "github-actions",
+   "window_hours": 168.0,
+   "results": {
+    "urls_processed": 28,
+    "extracted_ok": 5,
+    "confirmed_recent": 5,
+    "flagged_low_quality": 0,
+    "needs_date_review": 0,
+    "outside_window_rejected": 0,
+    "failed_extractions": 23,
+    "skipped_after_fetch": 5,
+    "flagged_any_date": 0
+   },
+   "settings": {
+    "keywords": [
+     "technical seo",
+     "content marketing"
+    ],
+    "competitor_domains": [
+     "searchengineland.com",
+     "www.searchenginejournal.com"
+    ],
+    "window_hours": 168,
+    "max_urls": 120,
+    "flag_threshold": 60,
+    "weights": {
+     "originality": 25,
+     "depth": 20,
+     "evidence": 20,
+     "usefulness": 20,
+     "readability": 15
+    },
+    "filter_by_keywords": true,
+    "search_sources": [
+     "gdelt_doc",
+     "bing_news_rss",
+     "medium_tag_feed",
+     "devto_tag_feed",
+     "hn_algolia"
+    ]
+   }
+  },
   {
    "file": "scans/scan_202612132129_62.json",
    "scan_id": 62,
@@ -1424,54 +1472,6 @@
     "outside_window_rejected": 0,
     "failed_extractions": 21,
     "skipped_after_fetch": 4,
-    "flagged_any_date": 0
-   },
-   "settings": {
-    "keywords": [
-     "technical seo",
-     "content marketing"
-    ],
-    "competitor_domains": [
-     "searchengineland.com",
-     "www.searchenginejournal.com"
-    ],
-    "window_hours": 168,
-    "max_urls": 120,
-    "flag_threshold": 60,
-    "weights": {
-     "originality": 25,
-     "depth": 20,
-     "evidence": 20,
-     "usefulness": 20,
-     "readability": 15
-    },
-    "filter_by_keywords": true,
-    "search_sources": [
-     "gdelt_doc",
-     "bing_news_rss",
-     "medium_tag_feed",
-     "devto_tag_feed",
-     "hn_algolia"
-    ]
-   }
-  },
-  {
-   "file": "scans/scan_202611121510_33.json",
-   "scan_id": 33,
-   "started_at": "2026-11-12T15:10:47Z",
-   "finished_at": "2026-11-12T15:13:58Z",
-   "status": "completed",
-   "trigger": "github-actions",
-   "window_hours": 168.0,
-   "results": {
-    "urls_processed": 25,
-    "extracted_ok": 3,
-    "confirmed_recent": 2,
-    "flagged_low_quality": 0,
-    "needs_date_review": 0,
-    "outside_window_rejected": 1,
-    "failed_extractions": 22,
-    "skipped_after_fetch": 2,
     "flagged_any_date": 0
    },
    "settings": {
